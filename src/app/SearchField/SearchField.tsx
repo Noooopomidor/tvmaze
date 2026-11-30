@@ -1,5 +1,5 @@
-import { Button } from '../ui-kit/Button/Button'
-import { usePresenter } from './logic/usePresenter'
+import { Button } from '@/app/ui-kit/Button/Button';
+import { usePresenter } from './logic/usePresenter';
 
 export const SearchField = () => {
   const {
@@ -10,11 +10,10 @@ export const SearchField = () => {
     showClear,
     handleChange,
     handleClear,
-    handleKeyDown,
-  } = usePresenter()
+  } = usePresenter();
 
   return (
-    <search className="flex h-16 w-full items-center gap-3 rounded-2xl border border-cyan-400/30 bg-slate-900/80 px-4 shadow-lg shadow-cyan-500/10 transition-shadow duration-150 ease-in-out focus-within:border-cyan-300 focus-within:shadow-cyan-400/30 focus-within:ring-4 focus-within:ring-cyan-400/20 motion-reduce:transition-none sm:h-20 sm:gap-4 sm:px-6">
+    <search className="flex h-16 w-full shrink-0 items-center gap-3 rounded-2xl border border-cyan-400/30 bg-slate-900/80 px-4 shadow-lg shadow-cyan-500/10 transition-shadow duration-150 ease-in-out focus-within:border-cyan-300 focus-within:shadow-cyan-400/30 focus-within:ring-4 focus-within:ring-cyan-400/20 motion-reduce:transition-none sm:h-20 sm:gap-4 sm:px-6">
       <span
         className="relative mr-1 size-5 shrink-0 rounded-full border-2 border-cyan-300"
         aria-hidden="true"
@@ -32,7 +31,6 @@ export const SearchField = () => {
         inputMode="search"
         value={value}
         onChange={handleChange}
-        onKeyDown={handleKeyDown}
         placeholder="Какое шоу ищем?"
         autoComplete="off"
         spellCheck={false}
@@ -56,5 +54,5 @@ export const SearchField = () => {
         )}
       </div>
     </search>
-  )
-}
+  );
+};
